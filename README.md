@@ -26,3 +26,4 @@ python -m streamlit run app.py
 The application will open in your web browser.
 Project Type
 Individual Python Project
+
